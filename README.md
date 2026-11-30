@@ -47,7 +47,6 @@ Saya **Syahwa**, mahasiswi semester 5 program studi **Teknik Informatika** di **
 | **[SIM Katering Dapur Hebat](https://sim-katering-dapur-hebat.vercel.app)** | Sistem informasi manajemen pemesanan katering multi-role lengkap dengan dokumentasi UML, ERD, dan DFD. | Web Stack, Vercel |
 | **[Heart Disease Cleveland Analysis](https://github.com/Syahwarahma03/heart-disease-cleveland)** | Analisis data mining dan klasifikasi biner menggunakan metodologi CRISP-DM. | Python, Data Mining |
 | **[Sistem Pakar Identifikasi Kulit](https://github.com/Syahwarahma03/UAS-KECERDASAN-BUATAN)** | Aplikasi web sistem pakar dengan metode *Forward Chaining* & *Certainty Factor* untuk rekomendasi bahan aktif skincare[cite: 1]. | HTML, JSON, Python |
-| **Digital Image Processing Pipeline** | Pemrosesan citra digital (Grayscale, Gaussian Blur, Otsu Thresholding, Morphological Closing). | Python, OpenCV |
 
 ---
 
